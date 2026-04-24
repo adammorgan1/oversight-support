@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oversight — Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0d0d0f;
+      --surface: #17171a;
+      --border: #2a2a2f;
+      --text: #e8e8ec;
+      --muted: #8e8e99;
+      --accent: #4f8ef7;
+      --accent-dim: #1c2f52;
+      --green: #34c759;
+      --green-dim: #0d2b18;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 60px 24px 80px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 640px;
+    }
+
+    header {
+      margin-bottom: 48px;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 14px;
+      margin-bottom: 32px;
+    }
+
+    .back-link:hover { text-decoration: underline; }
+
+    h1 {
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    .tldr {
+      background: var(--green-dim);
+      border: 1px solid #1a4a2a;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 32px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .tldr-icon {
+      font-size: 22px;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .tldr p {
+      color: #a8ddb5;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+
+    .tldr strong {
+      color: var(--green);
+    }
+
+    section {
+      margin-bottom: 36px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    p {
+      font-size: 15px;
+      color: #c8c8d0;
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      margin-top: 8px;
+    }
+
+    ul li {
+      font-size: 15px;
+      color: #c8c8d0;
+      padding: 4px 0;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: "–";
+      position: absolute;
+      left: 0;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    .divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 32px 0;
+    }
+
+    footer {
+      margin-top: 48px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    footer a {
+      color: var(--muted);
+    }
+
+    footer a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="back-link" href="support.html">&#x2039; Support</a>
+      <h1>Privacy Policy</h1>
+      <p class="meta">App: Oversight &nbsp;&middot;&nbsp; Last updated: March 29, 2026 &nbsp;&middot;&nbsp; <a href="mailto:adam8105@gmail.com">adam8105@gmail.com</a></p>
+    </header>
+
+    <div class="tldr">
+      <div class="tldr-icon">&#x2705;</div>
+      <p><strong>Short version:</strong> We collect nothing. No accounts, no analytics, no network requests, no tracking. All data lives on your device.</p>
+    </div>
+
+    <section>
+      <h2>Overview</h2>
+      <p>Oversight is a transparency tool that helps you track the public record of your elected representatives. We built it with a simple principle: your data stays on your device.</p>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <h2>What We Collect</h2>
+      <p><strong style="color: var(--text);">Nothing.</strong> We do not collect, transmit, store, or share any personal data.</p>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <h2>No Account Required</h2>
+      <p>Oversight does not require you to create an account, sign in, or provide any personal information. Open it and go.</p>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <h2>Local Database — No Network Requests</h2>
+      <p>All congressional data — member records, votes, bills, stock trade disclosures, ideology scores — is bundled directly in the app as a local SQLite database. The app makes no network requests at runtime. There is no server, no API call, no cloud sync.</p>
+      <p>Data is sourced from public government records:</p>
+      <ul>
+        <li><a href="https://congress.gov" target="_blank" rel="noopener">Congress.gov</a> — bills, votes, member records</li>
+        <li><a href="https://efts.senate.gov" target="_blank" rel="noopener">Senate Office of Public Records</a> — Senate stock trade disclosures (STOCK Act)</li>
+        <li><a href="https://disclosures-clerk.house.gov" target="_blank" rel="noopener">Clerk of the House</a> — House stock trade disclosures</li>
+        <li><a href="https://voteview.com" target="_blank" rel="noopener">DW-NOMINATE / Voteview</a> — ideology scores</li>
+      </ul>
+      <p style="margin-top: 12px;">This data is compiled at build time and shipped with the app. It does not update dynamically.</p>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <h2>State &amp; Representative Selection</h2>
+      <p>When you select your state and representatives during onboarding, those preferences are stored locally on your device using iOS's standard <code style="background: var(--surface); padding: 2px 6px; border-radius: 4px; font-size: 13px;">UserDefaults</code>. They never leave your device.</p>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <h2>No Analytics</h2>
+      <p>We do not use any analytics tools, crash reporting services, or behavioral tracking. We have no idea how you use the app, and we prefer it that way.</p>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <h2>No Advertising</h2>
+      <p>There are no ads in this app. We do not work with ad networks or data brokers.</p>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <h2>No Tracking</h2>
+      <p>We do not track you across apps or websites. There are no third-party SDKs in this app that perform tracking.</p>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <h2>Children's Privacy</h2>
+      <p>This app does not collect data from anyone, including children under 13.</p>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <h2>Changes to This Policy</h2>
+      <p>If we ever change this policy in a material way, we will update the "Last updated" date above and release a new version of the app. Because we collect no data, most changes would reflect new features — not new data practices.</p>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <h2>Contact</h2>
+      <p>Questions or concerns? Email us at <a href="mailto:adam8105@gmail.com">adam8105@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      <p>Oversight &mdash; by <a href="https://github.com/adammorgan1" target="_blank" rel="noopener">Adam Morgan</a></p>
+    </footer>
+  </div>
+</body>
+</html>
